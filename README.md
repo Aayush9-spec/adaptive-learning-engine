@@ -15,7 +15,7 @@ This is **NOT** a chatbot tutor. This is a **decision intelligence engine** that
 > "Given limited time, what topic should I study right now to maximize my exam score?"
  
 The system operates deterministically with full explainability, ensuring students understand exactly why each recommendation is made.
-
+ 
 ## ✨ Key Features 
   
 ### 1. **Student Assessment Engine**
@@ -51,7 +51,7 @@ Study Trigonometric Identities because:
 - Spaced repetition revision cycles
 - Exam countdown strategy
 - Auto-adjusts based on progress
-
+ 
 ### 6. **Offline-First Architecture**
 - Works completely without internet
 - Local SQLite database
@@ -104,7 +104,7 @@ Study Trigonometric Identities because:
          │ REST API
          ▼
 ┌─────────────────┐
-│  FastAPI Server │
+│  FastAPI Server │ 
 │   (Backend)     │
 └────────┬────────┘
          │
