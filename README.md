@@ -89,11 +89,11 @@ Study Trigonometric Identities because:
 - Nginx reverse proxy
 - Alembic migrations
 
-### System Architecture
+### System Architecture 
 
 ```
 ┌─────────────────┐
-│   Next.js PWA   │
+│   Next.js PWA   │ 
 │   (Frontend)    │
 └────────┬────────┘
          │
