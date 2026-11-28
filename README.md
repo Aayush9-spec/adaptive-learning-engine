@@ -168,16 +168,16 @@ chmod +x deploy-complete.sh
 
 **What you get**:
 - ✅ Live application URL (CloudFront)
-- ✅ Serverless API (Lambda + API Gateway)
-- ✅ Scalable database (DynamoDB)
-- ✅ AI features (Amazon Bedrock)
-- ✅ Demo users and data
-- ✅ Automated tests
+- ✅ Serverless API (Lambda + API Gateway) 
+- ✅ Scalable database (DynamoDB)  
+- ✅ AI features (Amazon Bedrock) 
+- ✅ Demo users and data 
+- ✅ Automated tests 
 
 **Cost**: $10-20/month for low-medium traffic
-
+  
 📖 **Detailed Guide**: See [QUICK_START_AWS.md](QUICK_START_AWS.md)
-
+ 
 ### Option 3: Local Development (Without Docker)
 
 For development without Docker:
