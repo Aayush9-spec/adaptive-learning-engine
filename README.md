@@ -139,15 +139,15 @@ docker-compose exec backend python fixtures/demo.py
 
 # Access the application
 # Frontend: http://localhost:3000
-# Backend API: http://localhost:8000
-# API Docs: http://localhost:8000/docs
+# Backend API: http://localhost:8000 
+# API Docs: http://localhost:8000/docs 
 ```
 
 **What you get**:
-- ✅ PostgreSQL database
-- ✅ FastAPI backend with all APIs
-- ✅ Next.js frontend with PWA support
-- ✅ Automatic offline sync
+- ✅ PostgreSQL database 
+- ✅ FastAPI backend with all APIs 
+- ✅ Next.js frontend with PWA support 
+- ✅ Automatic offline sync 
 - ✅ Sample data and demo users
 - ✅ Health checks and monitoring
 
