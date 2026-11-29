@@ -129,7 +129,7 @@ cp .env.example .env
 # Edit .env with your settings (at minimum, change JWT_SECRET and POSTGRES_PASSWORD)
 
 # Start all services (database, backend, frontend)
-docker-compose up -d
+docker-compose up -d  
 
 # Run database migrations
 docker-compose exec backend alembic upgrade head
@@ -171,7 +171,7 @@ chmod +x deploy-complete.sh
 - ✅ Serverless API (Lambda + API Gateway) 
 - ✅ Scalable database (DynamoDB)  
 - ✅ AI features (Amazon Bedrock) 
-- ✅ Demo users and data 
+- ✅ Demo users and data  
 - ✅ Automated tests 
 
 **Cost**: $10-20/month for low-medium traffic
