@@ -271,11 +271,11 @@ npm test
 ```bash
 # Run property tests
 pytest tests/property/
-```
+``` 
 
-## 🎓 Core Algorithms
+## 🎓 Core Algorithms 
 
-### Mastery Score Calculation
+### Mastery Score Calculation 
 ```python
 mastery_score = (
     0.5 * accuracy_rate +
@@ -286,7 +286,7 @@ mastery_score = (
 ```
 
 ### Priority Score Formula
-```python
+```python 
 Priority_Score = (Exam_Weightage × Importance_Factor) / 
                  (Weakness_Score × Dependency_Factor × Mastery_Level × Time_Cost)
 ```
@@ -297,11 +297,11 @@ Priority_Score = (Exam_Weightage × Importance_Factor) /
 3. Allocate time proportional to priority
 4. Reserve 20% for revision (spaced repetition)
 5. Ensure no topic exceeds 50% of daily time
-
+ 
 ## 📦 Submission Layout
 
 The final submission artifacts are available at repository root:
-
+ 
 - `backend/lambda_function.py` - AWS Lambda decision engine
 - `backend/requirements.txt` - backend Python dependencies
 - `frontend/lib/api.js` - frontend API client with offline-first helper
