@@ -259,7 +259,7 @@ cd backend
 pytest
 
 # Frontend
-cd frontend
+cd frontend 
 npm test
 ```
 
@@ -338,9 +338,9 @@ The final submission artifacts are available at repository root:
 - **Dashboard load time:** < 3s on 3G
 - **Minimum device specs:** 2GB RAM, dual-core processor
 - **Concurrent users:** 1000+
-
+ 
 ## 🔒 Security
-
+ 
 - Bcrypt password hashing (12 rounds)
 - JWT token authentication (24-hour expiration)
 - Role-based access control (RBAC)
@@ -385,12 +385,12 @@ cd backend
 python -m venv venv
 source venv/bin/activate  # or `venv\Scripts\activate` on Windows
 pip install -r requirements.txt
-uvicorn app.main:app --reload
+uvicorn app.main:app --reload 
 ```
 
 **Frontend:**
 ```bash
-cd frontend
+cd frontend 
 npm install
 npm run dev
 ```
