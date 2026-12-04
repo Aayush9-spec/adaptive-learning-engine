@@ -130,9 +130,9 @@ cp .env.example .env
 
 # Start all services (database, backend, frontend)
 docker-compose up -d  
-
-# Run database migrations
-docker-compose exec backend alembic upgrade head
+  
+# Run database migrations 
+docker-compose exec backend alembic upgrade head 
 
 # Load sample data (optional)
 docker-compose exec backend python fixtures/demo.py
