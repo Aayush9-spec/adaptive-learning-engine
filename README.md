@@ -12,22 +12,22 @@ An offline-first AI system that provides intelligent, explainable study recommen
      
 This is **NOT** a chatbot tutor. This is a **decision intelligence engine** that answers: 
   
-> "Given limited time, what topic should I study right now to maximize my exam score?"
+> "Given limited time, what topic should I study right now to maximize my exam score?" 
  
-The system operates deterministically with full explainability, ensuring students understand exactly why each recommendation is made.
+The system operates deterministically with full explainability, ensuring students understand exactly why each recommendation is made. 
  
 ## ✨ Key Features 
   
 ### 1. **Student Assessment Engine**
 - Tracks accuracy, speed, confidence, and mistake patterns   
 - Computes per-concept mastery scores (0-100) 
-- Real-time performance tracking  
+- Real-time performance tracking   
   
 ### 2. **Syllabus Knowledge Graph** 
 - Directed acyclic graph (DAG) of topics and prerequisites
 - Multi-level hierarchy: Subject → Chapter → Topic → Concept 
 - Exam weightage and estimated study time per topic 
-
+ 
 ### 3. **Decision Intelligence Algorithm** 
 Computes priority scores using: 
 ```
@@ -88,9 +88,9 @@ Study Trigonometric Identities because:
 - Docker & Docker Compose 
 - Nginx reverse proxy
 - Alembic migrations
-
+ 
 ### System Architecture 
-
+ 
 ```
 ┌─────────────────┐
 │   Next.js PWA   │ 
