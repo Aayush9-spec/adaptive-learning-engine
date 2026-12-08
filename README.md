@@ -6,7 +6,7 @@ An offline-first AI system that provides intelligent, explainable study recommen
    
 **Frontend Demo**: https://d3ctpm1r7o6k3m.cloudfront.net   
 **API Endpoint**: https://b3fw6ipszl.execute-api.us-east-1.amazonaws.com    
-**Status**: ✅ Production Ready | 71/71 Tests Passing       
+**Status**: ✅ Production Ready | 71/71 Tests Passing        
  
 ## 🎯 Overview 
      
@@ -144,12 +144,12 @@ docker-compose exec backend python fixtures/demo.py
 ```
 
 **What you get**:
-- ✅ PostgreSQL database 
+- ✅ PostgreSQL database  
 - ✅ FastAPI backend with all APIs 
 - ✅ Next.js frontend with PWA support 
 - ✅ Automatic offline sync 
-- ✅ Sample data and demo users
-- ✅ Health checks and monitoring
+- ✅ Sample data and demo users 
+- ✅ Health checks and monitoring 
 
 📖 **Detailed Guide**: See [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md)
 
