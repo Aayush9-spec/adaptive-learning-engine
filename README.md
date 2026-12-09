@@ -99,7 +99,7 @@ Study Trigonometric Identities because:
          │
     ┌────┴────┐
     │  SQLite │ (Offline)
-    └─────────┘
+    └─────────┘ 
          │
          │ REST API
          ▼
@@ -146,9 +146,9 @@ docker-compose exec backend python fixtures/demo.py
 **What you get**:
 - ✅ PostgreSQL database  
 - ✅ FastAPI backend with all APIs 
-- ✅ Next.js frontend with PWA support 
+- ✅ Next.js frontend with PWA support  
 - ✅ Automatic offline sync 
-- ✅ Sample data and demo users 
+- ✅ Sample data and demo users  
 - ✅ Health checks and monitoring 
 
 📖 **Detailed Guide**: See [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md)
@@ -190,7 +190,7 @@ cd adaptive-learning-engine
 
 2. **Set up PostgreSQL**
 ```bash
-# Install PostgreSQL 15
+# Install PostgreSQL 15 
 # Create database
 createdb adaptive_learning
 ```
