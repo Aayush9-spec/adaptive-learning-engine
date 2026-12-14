@@ -97,14 +97,14 @@ Study Trigonometric Identities because:
 │   (Frontend)    │
 └────────┬────────┘
          │
-    ┌────┴────┐
+    ┌────┴────┐ 
     │  SQLite │ (Offline)
     └─────────┘ 
          │
          │ REST API
          ▼
 ┌─────────────────┐
-│  FastAPI Server │ 
+│  FastAPI Server │  
 │   (Backend)     │
 └────────┬────────┘
          │
