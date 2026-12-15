@@ -181,22 +181,22 @@ chmod +x deploy-complete.sh
 ### Option 3: Local Development (Without Docker)
 
 For development without Docker:
-
+ 
 1. **Clone the repository**
 ```bash
 git clone https://github.com/yourusername/adaptive-learning-engine.git
-cd adaptive-learning-engine
+cd adaptive-learning-engine 
 ```
 
 2. **Set up PostgreSQL**
 ```bash
-# Install PostgreSQL 15 
+# Install PostgreSQL 15  
 # Create database
 createdb adaptive_learning
 ```
 
 3. **Start the backend**
-```bash
+```bash 
 cd backend
 python -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
