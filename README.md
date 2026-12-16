@@ -118,7 +118,7 @@ Study Trigonometric Identities because:
 ### Option 1: Docker Compose (Recommended for Local/Development)
 
 Get the entire system running with one command:
-
+ 
 ```bash
 # Clone the repository
 git clone https://github.com/yourusername/adaptive-learning-engine.git
@@ -137,7 +137,7 @@ docker-compose exec backend alembic upgrade head
 # Load sample data (optional)
 docker-compose exec backend python fixtures/demo.py
 
-# Access the application
+# Access the application 
 # Frontend: http://localhost:3000
 # Backend API: http://localhost:8000 
 # API Docs: http://localhost:8000/docs 
@@ -155,7 +155,7 @@ docker-compose exec backend python fixtures/demo.py
 
 ### Option 2: AWS Deployment (Production)
 
-Deploy to AWS in 15 minutes with one command:
+Deploy to AWS in 15 minutes with one command: 
 
 ```bash
 # Configure AWS credentials
@@ -179,7 +179,7 @@ chmod +x deploy-complete.sh
 📖 **Detailed Guide**: See [QUICK_START_AWS.md](QUICK_START_AWS.md)
  
 ### Option 3: Local Development (Without Docker)
-
+ 
 For development without Docker:
  
 1. **Clone the repository**
