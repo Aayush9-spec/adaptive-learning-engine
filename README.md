@@ -20,7 +20,7 @@ The system operates deterministically with full explainability, ensuring student
    
 ### 1. **Student Assessment Engine**
 - Tracks accuracy, speed, confidence, and mistake patterns   
-- Computes per-concept mastery scores (0-100) 
+- Computes per-concept mastery scores (0-100)  
 - Real-time performance tracking   
    
 ### 2. **Syllabus Knowledge Graph** 
@@ -36,10 +36,10 @@ Priority Score = (Exam Weightage × Importance) /
 ```
 
 ### 4. **Explainable AI** 🔍
-Every recommendation includes clear reasoning:
+Every recommendation includes clear reasoning:  
 ```
 Study Trigonometric Identities because:
-• 18% of exam questions come from this topic
+• 18% of exam questions come from this topic. 
 • Your current accuracy is 42% (needs improvement)
 • Mastering this unlocks 3 future chapters
 • Expected improvement: +12 marks
