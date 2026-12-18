@@ -20,16 +20,16 @@ The system operates deterministically with full explainability, ensuring student
    
 ### 1. **Student Assessment Engine**
 - Tracks accuracy, speed, confidence, and mistake patterns   
-- Computes per-concept mastery scores (0-100)  
+- Computes per-concept mastery scores (0-100)   
 - Real-time performance tracking   
    
 ### 2. **Syllabus Knowledge Graph** 
 - Directed acyclic graph (DAG) of topics and prerequisites
 - Multi-level hierarchy: Subject → Chapter → Topic → Concept  
 - Exam weightage and estimated study time per topic   
- 
+  
 ### 3. **Decision Intelligence Algorithm** 
-Computes priority scores using: 
+Computes priority scores using:  
 ```
 Priority Score = (Exam Weightage × Importance) / 
                  (Weakness Score × Dependency Factor × Mastery Level × Time Cost)
