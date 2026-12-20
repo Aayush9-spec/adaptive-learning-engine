@@ -2,20 +2,20 @@
 
 An offline-first AI system that provides intelligent, explainable study recommendations to students based on performance data, syllabus structure, and exam weightage.
  
-## 🌐 Live Demo 
+## 🌐 Live Demo  
    
 **Frontend Demo**: https://d3ctpm1r7o6k3m.cloudfront.net   
 **API Endpoint**: https://b3fw6ipszl.execute-api.us-east-1.amazonaws.com    
 **Status**: ✅ Production Ready | 71/71 Tests Passing         
  
 ## 🎯 Overview 
-     
+      
 This is **NOT** a chatbot tutor. This is a **decision intelligence engine** that answers: 
    
 > "Given limited time, what topic should I study right now to maximize my exam score?"  
  
 The system operates deterministically with full explainability, ensuring students understand exactly why each recommendation is made.  
- 
+  
 ## ✨ Key Features  
    
 ### 1. **Student Assessment Engine**
