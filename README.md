@@ -20,11 +20,11 @@ The system operates deterministically with full explainability, ensuring student
    
 ### 1. **Student Assessment Engine**
 - Tracks accuracy, speed, confidence, and mistake patterns   
-- Computes per-concept mastery scores (0-100)   
+- Computes per-concept mastery scores (0-100)    
 - Real-time performance tracking   
    
 ### 2. **Syllabus Knowledge Graph** 
-- Directed acyclic graph (DAG) of topics and prerequisites
+- Directed acyclic graph (DAG) of topics and prerequisites 
 - Multi-level hierarchy: Subject → Chapter → Topic → Concept  
 - Exam weightage and estimated study time per topic   
   
@@ -112,10 +112,10 @@ Study Trigonometric Identities because:
     │ PostgreSQL  │ (Cloud)
     └─────────────┘
 ```
-
+ 
 ## 🚀 Quick Start
 
-### Option 1: Docker Compose (Recommended for Local/Development)
+### Option 1: Docker Compose (Recommended for Local/Development) 
 
 Get the entire system running with one command:
  
@@ -142,7 +142,7 @@ docker-compose exec backend python fixtures/demo.py
 # Backend API: http://localhost:8000 
 # API Docs: http://localhost:8000/docs 
 ```
-
+ 
 **What you get**:
 - ✅ PostgreSQL database  
 - ✅ FastAPI backend with all APIs 
