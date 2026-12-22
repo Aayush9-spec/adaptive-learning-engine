@@ -7,7 +7,7 @@ An offline-first AI system that provides intelligent, explainable study recommen
 **Frontend Demo**: https://d3ctpm1r7o6k3m.cloudfront.net   
 **API Endpoint**: https://b3fw6ipszl.execute-api.us-east-1.amazonaws.com    
 **Status**: ✅ Production Ready | 71/71 Tests Passing         
- 
+  
 ## 🎯 Overview 
       
 This is **NOT** a chatbot tutor. This is a **decision intelligence engine** that answers: 
@@ -143,14 +143,14 @@ docker-compose exec backend python fixtures/demo.py
 # API Docs: http://localhost:8000/docs 
 ```
  
-**What you get**:
+**What you get**: 
 - ✅ PostgreSQL database  
 - ✅ FastAPI backend with all APIs 
 - ✅ Next.js frontend with PWA support  
 - ✅ Automatic offline sync 
 - ✅ Sample data and demo users  
 - ✅ Health checks and monitoring 
-
+ 
 📖 **Detailed Guide**: See [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md)
 
 ### Option 2: AWS Deployment (Production)
@@ -174,7 +174,7 @@ chmod +x deploy-complete.sh
 - ✅ Demo users and data  
 - ✅ Automated tests 
 
-**Cost**: $10-20/month for low-medium traffic
+**Cost**: $10-20/month for low-medium traffic 
   
 📖 **Detailed Guide**: See [QUICK_START_AWS.md](QUICK_START_AWS.md)
  
