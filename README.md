@@ -15,17 +15,17 @@ This is **NOT** a chatbot tutor. This is a **decision intelligence engine** that
 > "Given limited time, what topic should I study right now to maximize my exam score?"  
  
 The system operates deterministically with full explainability, ensuring students understand exactly why each recommendation is made.  
-  
+   
 ## ✨ Key Features  
    
 ### 1. **Student Assessment Engine**
 - Tracks accuracy, speed, confidence, and mistake patterns   
-- Computes per-concept mastery scores (0-100)    
+- Computes per-concept mastery scores (0-100)     
 - Real-time performance tracking   
    
-### 2. **Syllabus Knowledge Graph** 
+### 2. **Syllabus Knowledge Graph**  
 - Directed acyclic graph (DAG) of topics and prerequisites 
-- Multi-level hierarchy: Subject → Chapter → Topic → Concept  
+- Multi-level hierarchy: Subject → Chapter → Topic → Concept   
 - Exam weightage and estimated study time per topic   
   
 ### 3. **Decision Intelligence Algorithm** 
