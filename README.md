@@ -22,7 +22,7 @@ The system operates deterministically with full explainability, ensuring student
 - Tracks accuracy, speed, confidence, and mistake patterns   
 - Computes per-concept mastery scores (0-100)      
 - Real-time performance tracking   
-   
+    
 ### 2. **Syllabus Knowledge Graph**  
 - Directed acyclic graph (DAG) of topics and prerequisites  
 - Multi-level hierarchy: Subject → Chapter → Topic → Concept   
@@ -138,11 +138,11 @@ docker-compose exec backend alembic upgrade head
 docker-compose exec backend python fixtures/demo.py
 
 # Access the application 
-# Frontend: http://localhost:3000
+# Frontend: http://localhost:3000 
 # Backend API: http://localhost:8000 
 # API Docs: http://localhost:8000/docs 
 ```
- 
+  
 **What you get**: 
 - ✅ PostgreSQL database  
 - ✅ FastAPI backend with all APIs 
