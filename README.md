@@ -11,7 +11,7 @@ An offline-first AI system that provides intelligent, explainable study recommen
 ## 🎯 Overview 
       
 This is **NOT** a chatbot tutor. This is a **decision intelligence engine** that answers: 
-   
+    
 > "Given limited time, what topic should I study right now to maximize my exam score?"  
  
 The system operates deterministically with full explainability, ensuring students understand exactly why each recommendation is made.  
@@ -328,7 +328,7 @@ The final submission artifacts are available at repository root:
 
 ### School Admins
 - Access all teacher features
-- Manage users and classes
+- Manage users and classes 
 - View system-wide analytics 
 
 ## 📊 Performance Requirements
@@ -398,7 +398,7 @@ npm run dev
 ## 🤝 Contributing
 
 1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+2. Create a feature branch (`git checkout -b feature/amazing-feature`) 
 3. Commit your changes (`git commit -m 'Add amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
@@ -418,7 +418,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 For questions or issues:
 - Open an issue on GitHub
 - Check the [documentation](.kiro/specs/adaptive-learning-decision-engine/)
-- Review the [API documentation](http://localhost:8000/docs) when running locally
+- Review the [API documentation](http://localhost:8000/docs) when running locally 
 
 ---
                                                                              **Built with ❤️ for students who want to study smarter, not harder.**                     
