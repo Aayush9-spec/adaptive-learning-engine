@@ -408,9 +408,9 @@ npm run dev
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🙏 Acknowledgments
-
+ 
 - Built with property-based testing for mathematical correctness
-- Inspired by spaced repetition and cognitive science research
+- Inspired by spaced repetition and cognitive science research  
 - Designed for students in areas with unreliable internet connectivity
 
 ## 📞 Support
@@ -422,7 +422,7 @@ For questions or issues:
 
 ---
                                                                              **Built with ❤️ for students who want to study smarter, not harder.**                     
-
+ 
 
 
 
