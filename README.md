@@ -322,13 +322,13 @@ The final submission artifacts are available at repository root:
 
 ### Teachers
 - Monitor class-wide performance
-- Identify struggling students
+- Identify struggling students 
 - View topic-wise analytics
 - Predict exam outcomes
 
 ### School Admins
 - Access all teacher features
-- Manage users and classes 
+- Manage users and classes  
 - View system-wide analytics 
 
 ## 📊 Performance Requirements
@@ -339,7 +339,7 @@ The final submission artifacts are available at repository root:
 - **Minimum device specs:** 2GB RAM, dual-core processor
 - **Concurrent users:** 1000+
  
-## 🔒 Security
+## 🔒 Security 
  
 - Bcrypt password hashing (12 rounds)
 - JWT token authentication (24-hour expiration)
@@ -353,7 +353,7 @@ The final submission artifacts are available at repository root:
 - Progressive Web App (PWA)
 - Touch-friendly UI (44px minimum tap targets)
 - Offline-first architecture
-- Installable on iOS and Android
+- Installable on iOS and Android 
 
 ## 🛠️ Development
 
@@ -385,7 +385,7 @@ cd backend
 python -m venv venv
 source venv/bin/activate  # or `venv\Scripts\activate` on Windows
 pip install -r requirements.txt
-uvicorn app.main:app --reload 
+uvicorn app.main:app --reload  
 ```
 
 **Frontend:**
@@ -401,7 +401,7 @@ npm run dev
 2. Create a feature branch (`git checkout -b feature/amazing-feature`) 
 3. Commit your changes (`git commit -m 'Add amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+5. Open a Pull Request 
 
 ## 📄 License
 
