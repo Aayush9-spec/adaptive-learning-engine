@@ -17,7 +17,7 @@ This is **NOT** a chatbot tutor. This is a **decision intelligence engine** that
 The system operates deterministically with full explainability, ensuring students understand exactly why each recommendation is made.  
    
 ## ✨ Key Features  
-   
+    
 ### 1. **Student Assessment Engine**
 - Tracks accuracy, speed, confidence, and mistake patterns   
 - Computes per-concept mastery scores (0-100)       
@@ -66,7 +66,7 @@ Study Trigonometric Identities because:
 
 ## 🏗️ Architecture
 
-### Technology Stack
+### Technology Stack 
  
 **Frontend:** 
 - Next.js 14 (React 18) with App Router
@@ -93,7 +93,7 @@ Study Trigonometric Identities because:
  
 ```
 ┌─────────────────┐
-│   Next.js PWA   │ 
+│   Next.js PWA   │  
 │   (Frontend)    │
 └────────┬────────┘
          │
@@ -146,7 +146,7 @@ docker-compose exec backend python fixtures/demo.py
 **What you get**: 
 - ✅ PostgreSQL database  
 - ✅ FastAPI backend with all APIs 
-- ✅ Next.js frontend with PWA support  
+- ✅ Next.js frontend with PWA support   
 - ✅ Automatic offline sync 
 - ✅ Sample data and demo users  
 - ✅ Health checks and monitoring 
